@@ -174,10 +174,11 @@ body.aberto .faixa-titulo{animation:faixaEntra 1.15s cubic-bezier(.22,.8,.24,1) 
  .cap{bottom:104px}.cap p{max-width:88vw}.rola{display:none}
  .leitura{gap:12px;font-size:10px;letter-spacing:.2em}.leitura .ticks i{width:16px}
  .cap .acoes .btn-wa,.cap .acoes .btn-ghost{padding:13px 18px}
- .palco .foto[data-cap="1"] img{object-position:36% 30%}
- .palco .foto[data-cap="2"] img{object-position:42% 40%}
- .palco .foto[data-cap="3"] img{object-position:50% 30%}
- .palco .foto[data-cap="4"] img{object-position:57% 46%}
+ /* enquadramento mobile: focinho, orelhas e rosto dentro do quadro */
+ .palco .foto[data-cap="1"] img{object-position:2% 30%}
+ .palco .foto[data-cap="2"] img{object-position:52% 40%}
+ .palco .foto[data-cap="3"] img{object-position:72% 30%}
+ .palco .foto[data-cap="4"] img{object-position:59% 46%}
 }
 
 /* marquee inclinada */
@@ -465,6 +466,13 @@ footer{align-items:center;border-top:1px solid rgba(242,234,217,.12);padding:30p
  display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--marfim2);background:rgba(10,14,11,.9);position:relative;z-index:1}
 footer a{padding:10px 0;color:var(--marfim)}
 footer .logo-rodape{height:46px;width:auto}
+/* mobile: foto inteira, sem corte. O height dos atributos virava altura fixa
+   e anulava o aspect-ratio, estreitando os cards e cortando os animais;
+   height:auto devolve a proporção e o quadrado mostra a foto como ela é. */
+@media(max-width:760px){
+ .card img,.card:nth-child(n) img,.passo-card img,.conq-foto img,.hist-foto img{
+  height:auto;aspect-ratio:1/1;object-position:center}
+}
 @media print{.fade-up{opacity:1!important;transform:none!important}.linha-mask>span{transform:none!important}#manifesto .texto .w{opacity:1!important}#preloader,.grain,.marca-dagua,header{display:none!important}}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
@@ -836,8 +844,10 @@ function aoRolar(){
   var op=clamp(1-Math.abs(d)*1.55,0,1);
   if(i===0&&pos<.32)op=1; if(i===3&&pos>2.68)op=1;
   f.style.opacity=op;
-  var escala=1.14-clamp(1-Math.abs(d),0,1)*.12;
-  f.style.transform="scale("+escala+") translateY("+(d*-26)+"px)";
+  /* no mobile, zoom e parallax menores: menos corte nas bordas do quadro */
+  var movel=window.matchMedia("(max-width:760px)").matches;
+  var escala=(movel?1.10:1.14)-clamp(1-Math.abs(d),0,1)*(movel?.08:.12);
+  f.style.transform="scale("+escala+") translateY("+(d*(movel?-16:-26))+"px)";
  });
  caps.forEach(function(c,i){
   var d=pos-i, op;
