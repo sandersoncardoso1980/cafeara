@@ -6,17 +6,37 @@
 <meta name="color-scheme" content="dark">
 <title>Haras Cafeara — Mangalarga Marchador em Santana do Paraíso, MG</title>
 <meta name="description" content="Haras Cafeara, Santana do Paraíso-MG. Mangalarga Marchador: venda permanente de animais, coberturas, óvulos e embriões. Éguas de pista e reprodução.">
+<link rel="canonical" href="https://cafeara.alquimia-digital.workers.dev/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Haras Cafeara">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://cafeara.alquimia-digital.workers.dev/">
 <meta property="og:title" content="Haras Cafeara — Mangalarga Marchador">
 <meta property="og:description" content="Santana do Paraíso-MG. Venda permanente de animais, coberturas, óvulos e embriões.">
-<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image" content="https://cafeara.alquimia-digital.workers.dev/assets/og.jpg">
+<meta property="og:image:alt" content="Haras Cafeara — Mangalarga Marchador, Santana do Paraíso, MG">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Haras Cafeara — Mangalarga Marchador">
 <meta name="twitter:description" content="Santana do Paraíso-MG. Venda permanente de animais, coberturas, óvulos e embriões.">
-<meta name="twitter:image" content="assets/og.jpg">
+<meta name="twitter:image" content="https://cafeara.alquimia-digital.workers.dev/assets/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Haras Cafeara",
+"description":"Mangalarga Marchador em Santana do Paraíso-MG: venda permanente de animais, coberturas, óvulos e embriões. Éguas de pista e reprodução.",
+"url":"https://cafeara.alquimia-digital.workers.dev/","image":"https://cafeara.alquimia-digital.workers.dev/assets/og.jpg","logo":"https://cafeara.alquimia-digital.workers.dev/assets/logo-cafeara.webp",
+"telephone":"+55-31-98251-9650",
+"address":{"@type":"PostalAddress","addressLocality":"Santana do Paraíso","addressRegion":"MG","addressCountry":"BR"},
+"sameAs":["https://www.instagram.com/harascafeara/"]}
+</script>
+<!-- Analytics: os atributos data-ga-cta dos botoes sao o andaime pronto.
+     Nada e coletado sem um ID real: ao ter o GA4, inserir o gtag.js com o ID
+     e um listener de clique em [data-ga-cta] enviando o valor como rotulo do evento. -->
+<noscript><style>#preloader{display:none}</style></noscript>
+<script>try{if(sessionStorage.getItem("cafeara-visto"))document.documentElement.classList.add("sem-preloader");}catch(e){}</script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/asset-5b2951403e.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/asset-9905f38dd7.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -33,10 +53,14 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;min-height:44px}
 ::selection{background:var(--verde);color:#06130a}
+a:focus-visible,button:focus-visible{outline:2px solid var(--dourado);outline-offset:3px;border-radius:4px}
+.pular{position:fixed;top:12px;left:12px;z-index:300;background:var(--dourado);color:#171106;font-weight:700;
+ font-size:14px;padding:12px 20px;border-radius:999px;transform:translateY(-220%);transition:transform .25s}
+.pular:focus-visible{transform:none;outline-color:var(--marfim)}
+html.sem-preloader #preloader{display:none}
 
 /* marca d'água: casal passeando, fixa atrás de toda a página */
-.marca-dagua{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.48;
- filter:blur(2px) saturate(.92);transform:scale(1.04)}
+.marca-dagua{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.48;transform:scale(1.04)}
 .marca-dagua img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
 
 /* grain cinematográfico */
@@ -84,7 +108,14 @@ nav a:hover::after{width:100%}
  padding:13px 22px;border-radius:999px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;
  background:rgba(10,14,11,.25);backdrop-filter:blur(6px);transition:border-color .3s,background .3s;will-change:transform}
 .btn-ghost:hover{border-color:var(--dourado);background:rgba(10,14,11,.5)}
-@media(max-width:760px){nav a.navlink{display:none}.marca img{height:42px}}
+@media(max-width:760px){nav a.navlink{display:none}.marca img{height:42px}
+ .grain{display:none}
+ .btn-ghost,.card .num,.card .tag,.resumo{backdrop-filter:none;-webkit-backdrop-filter:none}
+ .btn-ghost{background:rgba(10,14,11,.55)}
+ .card .num,.card .tag{background:rgba(10,14,11,.72)}
+ .resumo{background:rgba(10,14,11,.88)}
+ .leitura{background:rgba(10,14,11,.66);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+ header.scrolled{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
 
 /* ===== SCROLLTELLING: rolar é a marcha ===== */
 #marcha{position:relative;z-index:1;height:440vh}
@@ -211,7 +242,7 @@ section{position:relative;z-index:1;padding:clamp(84px,12vw,150px) clamp(18px,5v
 .card .perguntar:hover svg{transform:translateX(5px)}
 .tambem{margin-top:clamp(48px,7vw,84px);border-top:1px solid rgba(242,234,217,.14);padding-top:36px;
  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px}
-.tambem h4{font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--dourado);grid-column:1/-1}
+.tambem h3{font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--dourado);grid-column:1/-1}
 .tambem .nome{font-family:var(--serif);font-size:21px;text-transform:uppercase}
 .tambem .det{font-family:var(--serif2);font-style:italic;font-size:17px;color:var(--marfim2);margin-top:4px;line-height:1.45}
 @media(max-width:900px){
@@ -224,7 +255,8 @@ section{position:relative;z-index:1;padding:clamp(84px,12vw,150px) clamp(18px,5v
 </style>
 </head>
 <body>
-<div class="marca-dagua" aria-hidden="true"><img src="assets/asset-e02652de85.webp" alt=""></div>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="marca-dagua" aria-hidden="true"><img src="assets/asset-044d396e8c.webp" alt="" width="480" height="640" decoding="async"></div>
 <div class="grain" aria-hidden="true"></div>
 <div id="progresso" aria-hidden="true"></div>
 <div id="cursor" aria-hidden="true"></div><div id="cursorRing" aria-hidden="true"></div>
@@ -237,7 +269,7 @@ section{position:relative;z-index:1;padding:clamp(84px,12vw,150px) clamp(18px,5v
 </div>
 
 <header id="topo">
- <a class="marca" href="#marcha" data-ga-cta="header-marca" aria-label="Haras Cafeara — Mangalarga Marchador, voltar ao início"><img src="assets/asset-bbfb077ded.png" alt="Haras Cafeara — Mangalarga Marchador"></a>
+ <a class="marca" href="#marcha" data-ga-cta="header-marca" aria-label="Haras Cafeara — Mangalarga Marchador, voltar ao início"><img src="assets/logo-cafeara.webp" alt="Haras Cafeara — Mangalarga Marchador" width="515" height="225"></a>
  <nav>
   <a class="navlink" href="#plantel">Plantel</a>
   <a class="navlink" href="#montador">Monte o seu</a>
@@ -249,12 +281,12 @@ section{position:relative;z-index:1;padding:clamp(84px,12vw,150px) clamp(18px,5v
 </header>
 
 <!-- SCROLLTELLING -->
-<div id="marcha">
+<div id="marcha"><span id="conteudo" tabindex="-1"></span>
  <div class="palco" id="palco">
-  <div class="foto" data-cap="1"><img src="assets/asset-f567789224.webp" alt="Galatéa da Agrotexas, égua tordilha Mangalarga Marchador em perfil" fetchpriority="high"></div>
-  <div class="foto" data-cap="2"><img src="assets/asset-9905f38dd7.jpg" alt="Close da cabeça e do olho de Gameleira Cafeara, égua alazã"></div>
-  <div class="foto" data-cap="3"><img src="assets/asset-9916e5a494.jpg" alt="Donzela Cafeara, uma das principais doadoras do haras"></div>
-  <div class="foto" data-cap="4"><img src="assets/asset-fcae4f5015.webp" alt="Mulher ao lado da cabeça de cavalo dourado, segurando o cabresto, ao pôr do sol no pasto"></div>
+  <div class="foto" data-cap="1"><img src="assets/asset-5b2951403e.webp" alt="Galatéa da Agrotexas, égua tordilha Mangalarga Marchador em perfil" width="1280" height="1280" fetchpriority="high"></div>
+  <div class="foto" data-cap="2"><img src="assets/asset-9905f38dd7.jpg" alt="Close da cabeça e do olho de Gameleira Cafeara, égua alazã" width="640" height="640" loading="eager" decoding="async"></div>
+  <div class="foto" data-cap="3"><img src="assets/asset-9916e5a494.jpg" alt="Donzela Cafeara, uma das principais doadoras do haras" width="576" height="576" loading="eager" decoding="async"></div>
+  <div class="foto" data-cap="4"><img src="assets/asset-fcae4f5015.webp" alt="Mulher ao lado da cabeça de cavalo dourado, segurando o cabresto, ao pôr do sol no pasto" width="1344" height="756" loading="eager" decoding="async"></div>
   <div class="veu" id="veu"></div>
   <div class="faixa-titulo" id="faixaTitulo" aria-hidden="true"></div>
   <div class="capitulos">
@@ -319,7 +351,7 @@ section{position:relative;z-index:1;padding:clamp(84px,12vw,150px) clamp(18px,5v
  <div class="grade" id="gradePlantel"></div>
 
  <div class="tambem fade-up">
-  <h4>E também na casa</h4>
+  <h3>E também na casa</h3>
   <div><div class="nome">Guerreira Cafeara</div><div class="det">Pontuado Dazelina × Cereja Cafeara — a jovem promessa.</div></div>
   <div><div class="nome">Kibela Cafeara</div><div class="det">Encantado da Agrotexas × Helena Cafeara — a grande aposta.</div></div>
   <div><div class="nome">Desafeto Cafeara</div><div class="det">Futuro Formoso 2S × Diana da Pao Grande — campeão de marcha castrado em Ipatinga.</div></div>
@@ -452,27 +484,27 @@ footer .logo-rodape{height:46px;width:auto}
    <div class="passo fade-up">
     <h3><b>01</b> Qual é o seu objetivo?</h3>
     <div class="opcoes" data-grupo="objetivo">
-     <button class="opcao sel" data-valor="Entrar na pista">Entrar na pista</button>
-     <button class="opcao" data-valor="Reproduzir e criar">Reproduzir e criar</button>
-     <button class="opcao" data-valor="Lazer, passeio e enduro">Lazer, passeio e enduro</button>
-     <button class="opcao" data-valor="Meu primeiro marchador">Meu primeiro marchador</button>
+     <button type="button" class="opcao sel" aria-pressed="true" data-valor="Entrar na pista">Entrar na pista</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Reproduzir e criar">Reproduzir e criar</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Lazer, passeio e enduro">Lazer, passeio e enduro</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Meu primeiro marchador">Meu primeiro marchador</button>
     </div>
    </div>
    <div class="passo fade-up">
     <h3><b>02</b> O que você procura?</h3>
     <div class="opcoes" data-grupo="perfil">
-     <button class="opcao sel" data-valor="Égua de pista / doadora">Égua de pista / doadora</button>
-     <button class="opcao" data-valor="Cobertura / futuro garanhão">Cobertura / futuro garanhão</button>
-     <button class="opcao" data-valor="Óvulo ou embrião">Óvulo ou embrião</button>
-     <button class="opcao" data-valor="Animal pronto para montar">Animal pronto para montar</button>
+     <button type="button" class="opcao sel" aria-pressed="true" data-valor="Égua de pista / doadora">Égua de pista / doadora</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Cobertura / futuro garanhão">Cobertura / futuro garanhão</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Óvulo ou embrião">Óvulo ou embrião</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Animal pronto para montar">Animal pronto para montar</button>
     </div>
    </div>
    <div class="passo fade-up">
     <h3><b>03</b> Para quando?</h3>
     <div class="opcoes" data-grupo="momento">
-     <button class="opcao sel" data-valor="Agora — quero disponibilidade">Agora</button>
-     <button class="opcao" data-valor="Próxima estação">Próxima estação</button>
-     <button class="opcao" data-valor="Só pesquisando por enquanto">Só pesquisando</button>
+     <button type="button" class="opcao sel" aria-pressed="true" data-valor="Agora — quero disponibilidade">Agora</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Próxima estação">Próxima estação</button>
+     <button type="button" class="opcao" aria-pressed="false" data-valor="Só pesquisando por enquanto">Só pesquisando</button>
     </div>
    </div>
   </div>
@@ -502,22 +534,22 @@ footer .logo-rodape{height:46px;width:auto}
  <div class="carrossel">
   <div class="trilho" id="trilho">
    <article class="passo-card">
-    <div class="foto-wrap"><img src="assets/asset-a6099dccb8.jpg" alt="Placa do Haras Cafeara e vista da propriedade" loading="lazy"></div>
+    <div class="foto-wrap"><img src="assets/asset-a6099dccb8.jpg" alt="Placa do Haras Cafeara e vista da propriedade" width="640" height="640" loading="lazy" decoding="async"></div>
     <div class="meta"><div class="n">01</div><div><h3>Chegue pela conversa</h3>
     <p>Tudo começa no WhatsApp, direto com o Carlos: conte seu objetivo — ou monte ele aqui em cima — e receba o que está disponível na venda permanente.</p></div></div>
    </article>
    <article class="passo-card">
-    <div class="foto-wrap"><img src="assets/asset-0d48025c12.jpg" alt="Casal com cavalo do haras, montanhas ao fundo" loading="lazy"></div>
+    <div class="foto-wrap"><img src="assets/asset-0d48025c12.jpg" alt="Casal com cavalo do haras, montanhas ao fundo" width="640" height="640" loading="lazy" decoding="async"></div>
     <div class="meta"><div class="n">02</div><div><h3>Conheça nome a nome</h3>
     <p>Genealogia aberta, sociedade declarada, prêmio citado com endereço: Galatéa, Ungida, Isca, Hera, Justiça, Gameleira… cada égua com a sua história.</p></div></div>
    </article>
    <article class="passo-card">
-    <div class="foto-wrap"><img src="assets/asset-ab4c983081.jpg" alt="Grupo montado em enduro equestre do Núcleo Vale do Aço" loading="lazy"></div>
+    <div class="foto-wrap"><img src="assets/asset-ab4c983081.jpg" alt="Grupo montado em enduro equestre do Núcleo Vale do Aço" width="640" height="640" loading="lazy" decoding="async"></div>
     <div class="meta"><div class="n">03</div><div><h3>Escolha com calma</h3>
     <p>Pista, reprodução ou sela: o marchador certo é o que combina com a sua vida. Sem pressa, sem empurrão — a casa prefere você voltando.</p></div></div>
    </article>
    <article class="passo-card">
-    <div class="foto-wrap"><img src="assets/asset-19a97b7fd2.jpg" alt="Pôr do sol no Haras Cafeara" loading="lazy"></div>
+    <div class="foto-wrap"><img src="assets/asset-19a97b7fd2.jpg" alt="Pôr do sol no Haras Cafeara" width="640" height="640" loading="lazy" decoding="async"></div>
     <div class="meta"><div class="n">04</div><div><h3>A marcha continua</h3>
     <p>Animal, cobertura, óvulo ou embrião: a genética Cafeara segue marchando na sua casa — e a porteira daqui continua aberta para você.</p></div></div>
    </article>
@@ -538,7 +570,7 @@ footer .logo-rodape{height:46px;width:auto}
 
  <div class="conq-grid">
   <figure class="conq-foto fade-up">
-   <img src="assets/asset-4ef8e11141.jpg" alt="Galatéa da Agrotexas em pista de exposição, com apresentador" loading="lazy">
+   <img src="assets/asset-4ef8e11141.jpg" alt="Galatéa da Agrotexas em pista de exposição, com apresentador" width="576" height="576" loading="lazy" decoding="async">
    <figcaption>Galatéa da Agrotexas, em pista.</figcaption>
   </figure>
   <div class="fade-up">
@@ -577,7 +609,7 @@ footer .logo-rodape{height:46px;width:auto}
    </div>
   </div>
   <figure class="hist-foto fade-up">
-   <img src="assets/asset-df631285e6.jpg" alt="Turma do curso de doma sob a faixa Haras Cafeara" loading="lazy">
+   <img src="assets/asset-df631285e6.jpg" alt="Turma do curso de doma sob a faixa Haras Cafeara" width="640" height="640" loading="lazy" decoding="async">
    <figcaption>Curso de doma sediado no haras.</figcaption>
   </figure>
  </div>
@@ -603,7 +635,7 @@ footer .logo-rodape{height:46px;width:auto}
 </section>
 
 <footer>
- <img class="logo-rodape" src="assets/asset-bbfb077ded.png" alt="Haras Cafeara — Mangalarga Marchador" loading="lazy">
+ <img class="logo-rodape" src="assets/logo-cafeara.webp" alt="Haras Cafeara — Mangalarga Marchador" width="515" height="225" loading="lazy" decoding="async">
  <span>Fotos: @harascafeara</span>
  <a href="#marcha" data-ga-cta="rodape-topo">Voltar ao início ↑</a>
 </footer>
@@ -615,14 +647,19 @@ var reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var WA = "https://wa.me/5531982519650?text=";
 
 /* preloader — ao sair, a faixa em degradê entra da esquerda atrás do título */
+var repetida=document.documentElement.classList.contains("sem-preloader");
 function abrePagina(){
  document.getElementById("preloader").classList.add("done");
  document.body.classList.add("aberto");
+ try{sessionStorage.setItem("cafeara-visto","1");}catch(e){}
 }
-window.addEventListener("load",function(){
- setTimeout(abrePagina, reduzido?60:1150);
-});
-setTimeout(abrePagina,3200);
+if(repetida){abrePagina();}
+else{
+ window.addEventListener("load",function(){
+  setTimeout(abrePagina, reduzido?60:900);
+ });
+ setTimeout(abrePagina,3200);
+}
 
 /* marquee */
 var itens=["Mangalarga Marchador","Santana do Paraíso · MG","Venda permanente","Animais · Coberturas · Óvulos · Embriões","Éguas de pista e reprodução","#AquiTemPaixão"];
@@ -631,19 +668,19 @@ document.getElementById("faixaMarquee").innerHTML=metade+metade;
 
 /* plantel */
 var plantel=[
- {nome:"Ungida da Borracha",img:"assets/asset-949a73f881.jpg",alt:"Ungida da Borracha, égua alazã em perfil",gen:"Rolo Bavária × Joaninha da Borracha",soc:"Sociedade Cafeara · Dunorte · Borracha",tag:"Plantel",ela:true},
- {nome:"Isca do Porto Palmeira",img:"assets/asset-43412c6d2d.jpg",alt:"Isca do Porto Palmeira, égua pampa em perfil",gen:"Delete Caxambuense × Zora do Porto Palmeira",soc:"Sociedade Cafeara · Dunorte · Lafaiete",tag:"Doadora de embriões",ela:true},
- {nome:"Hera Cafeara",img:"assets/asset-fa347af7c7.jpg",alt:"Hera Cafeara, égua baia em perfil",gen:"Monarca de Alcatéia × Diana da Pao Grande",soc:"Criação Cafeara",tag:"Plantel",ela:true},
- {nome:"Justiça Cafeara",img:"assets/asset-7acfbb4958.jpg",alt:"Justiça Cafeara, égua alazã em perfil",gen:"Comandante Elfar × Dakota Cafeara",soc:"Criação Cafeara",tag:"Plantel",ela:true},
- {nome:"Gameleira Cafeara",img:"assets/asset-8e6f0a1d88.jpg",alt:"Gameleira Cafeara, égua alazã em perfil",gen:"Nemo Porteira Azul × Dakota Cafeara",soc:"Criação Cafeara",tag:"Plantel",ela:true},
- {nome:"História Cafeara",img:"assets/asset-213fb955d3.jpg",alt:"História Cafeara, égua tordilha em perfil",gen:"Atrevido da Morada Nova × Diana da Pao Grande",soc:"Presente no 1º Leilão Amigos Vale do Aço",tag:"Plantel",ela:true},
- {nome:"Maldonado de Três Corações",img:"assets/asset-78951b4531.jpg",alt:"Maldonado de Três Corações, cavalo preto em perfil",gen:"Galante Formoso 2S × Famosa de Três Corações",soc:"Futuro garanhão da casa",tag:"Futuro garanhão",ela:false}
+ {nome:"Ungida da Borracha",img:"assets/asset-949a73f881.jpg",w:640,h:639,alt:"Ungida da Borracha, égua alazã em perfil",gen:"Rolo Bavária × Joaninha da Borracha",soc:"Sociedade Cafeara · Dunorte · Borracha",tag:"Plantel",ela:true},
+ {nome:"Isca do Porto Palmeira",img:"assets/asset-43412c6d2d.jpg",w:624,h:623,alt:"Isca do Porto Palmeira, égua pampa em perfil",gen:"Delete Caxambuense × Zora do Porto Palmeira",soc:"Sociedade Cafeara · Dunorte · Lafaiete",tag:"Doadora de embriões",ela:true},
+ {nome:"Hera Cafeara",img:"assets/asset-fa347af7c7.jpg",w:640,h:640,alt:"Hera Cafeara, égua baia em perfil",gen:"Monarca de Alcatéia × Diana da Pao Grande",soc:"Criação Cafeara",tag:"Plantel",ela:true},
+ {nome:"Justiça Cafeara",img:"assets/asset-7acfbb4958.jpg",w:576,h:575,alt:"Justiça Cafeara, égua alazã em perfil",gen:"Comandante Elfar × Dakota Cafeara",soc:"Criação Cafeara",tag:"Plantel",ela:true},
+ {nome:"Gameleira Cafeara",img:"assets/asset-8e6f0a1d88.jpg",w:576,h:575,alt:"Gameleira Cafeara, égua alazã em perfil",gen:"Nemo Porteira Azul × Dakota Cafeara",soc:"Criação Cafeara",tag:"Plantel",ela:true},
+ {nome:"História Cafeara",img:"assets/asset-213fb955d3.jpg",w:576,h:576,alt:"História Cafeara, égua tordilha em perfil",gen:"Atrevido da Morada Nova × Diana da Pao Grande",soc:"Presente no 1º Leilão Amigos Vale do Aço",tag:"Plantel",ela:true},
+ {nome:"Maldonado de Três Corações",img:"assets/asset-78951b4531.jpg",w:640,h:640,alt:"Maldonado de Três Corações, cavalo preto em perfil",gen:"Galante Formoso 2S × Famosa de Três Corações",soc:"Futuro garanhão da casa",tag:"Futuro garanhão",ela:false}
 ];
 var grade=document.getElementById("gradePlantel");
 grade.innerHTML=plantel.map(function(a,i){
  var msg=encodeURIComponent("Olá! Vim pela página do Haras Cafeara e quero saber mais sobre "+(a.ela?"a ":"o ")+a.nome+" ("+a.gen+"). Está disponível?");
  return '<article class="card fade-up"><div class="tilt"><span class="num">0'+(i+1)+' / 07</span><span class="tag">'+a.tag+'</span>'
- +'<img src="'+a.img+'" alt="'+a.alt+'" loading="lazy"><div class="brilho"></div></div>'
+ +'<img src="'+a.img+'" alt="'+a.alt+'" width="'+a.w+'" height="'+a.h+'" loading="lazy" decoding="async"><div class="brilho"></div></div>'
  +'<div class="info"><h3>'+a.nome+'</h3><div class="genealogia">'+a.gen+'</div><div class="sociedade">'+a.soc+'</div>'
  +'<a class="perguntar" data-ga-cta="plantel-'+a.nome.toLowerCase().replace(/[^a-z]+/g,"-")+'" href="'+WA+msg+'" target="_blank" rel="noopener">Perguntar por '+(a.ela?"ela":"ele")
  +' <svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></div></article>';
@@ -689,8 +726,8 @@ function atualizaMontador(){
 document.querySelectorAll(".opcoes").forEach(function(grupo){
  grupo.addEventListener("click",function(e){
   var btn=e.target.closest(".opcao"); if(!btn)return;
-  grupo.querySelectorAll(".opcao").forEach(function(b){b.classList.remove("sel");});
-  btn.classList.add("sel");
+  grupo.querySelectorAll(".opcao").forEach(function(b){b.classList.remove("sel");b.setAttribute("aria-pressed","false");});
+  btn.classList.add("sel");btn.setAttribute("aria-pressed","true");
   estado[grupo.dataset.grupo]=btn.dataset.valor;
   atualizaMontador();
  });
